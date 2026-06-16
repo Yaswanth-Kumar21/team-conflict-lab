@@ -2,6 +2,6 @@
   "name": "team-conflict-lab",
   "version": "1.0.0",
   "environment": "production",
-  "port": 3000,
+  "port": 8080,
   "debug": false
 }
